@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm view *)",
+      "Bash(python -c \"import sys,json; v=json.load\\(sys.stdin\\); print\\([x for x in v if x.startswith\\('2.'\\)]\\)\")",
+      "Bash(npm test *)",
+      "Bash(npm run *)",
+      "mcp__playwright"
+    ]
+  }
+}
